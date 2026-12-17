@@ -65,7 +65,3 @@ For coding tasks, use the codex-model-routing skill. Let Sol own implementation.
 Subagents use their own tokens and context. This setup may reduce use of a more expensive model on some tasks, but it does not guarantee lower total usage. The advisor and worker inherit the main agent's permissions; the role files guide behavior rather than enforcing read-only access. Fast mode is a separate speed setting and can use more allowance or credits; see [Codex speed settings](https://learn.chatgpt.com/docs/agent-configuration/speed).
 
 This pattern was prompted by [Roman Miller's Sol/Astra/Luna reel](https://www.instagram.com/reel/DgfhA60xAal/). Similar open-source orchestration skills already exist, including [Astra–Sol–Luna Orchestrator](https://github.com/RumuH/astra-sol-luna-orchestrator). This repository offers a short, inspectable setup; it makes no originality or benchmark claim.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
