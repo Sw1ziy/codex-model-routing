@@ -4,6 +4,8 @@ A small Codex skill for coding tasks with a Sol lead, an Astra advisor, and a Lu
 
 This repository contains instructions and agent profiles. It does not run a background router or measure token savings.
 
+**Claude Code users:** see the [Sonnet / Opus / Haiku setup](claude/README.md) for the equivalent skill and agent profiles.
+
 ## Roles
 
 | Role | Model in the sample setup | Work |
